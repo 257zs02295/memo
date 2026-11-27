@@ -1,0 +1,90 @@
+body.container {
+  padding-top: 70px;
+  padding-bottom: 200px;
+}
+:root {
+  scroll-behavior: auto;
+}
+p.card-text {
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+body[data-bs-theme="light"] {
+  --memo-main: #5e81ac;
+  --memo-main-rgb: 94, 129, 172;
+  --memo-header-text-rgb: 255, 255, 255;
+  --memo-bg: #eceff4;
+  --memo-bg-rgb: 236, 239, 244;
+  --memo-text: #2e3440;
+  --memo-delete: #bf616a;
+  --memo-send: #85cdca;
+  --memo-send-icon: #ffffff;
+}
+
+body[data-bs-theme="dark"] {
+  --memo-main: #5e81ac;
+  --memo-main-rgb: 94, 129, 172;
+  --memo-header-text-rgb: 255, 255, 255;
+  --memo-bg: #2e3440;
+  --memo-bg-rgb: 46, 52, 64;
+  --memo-text: #eceff4;
+  --memo-delete: #bf616a;
+  --memo-send: #85cdca;
+  --memo-send-icon: #2e3440;
+}
+
+body[data-bs-theme] {
+  --bs-primary: var(--memo-main);
+  --bs-primary-rgb: var(--memo-main-rgb);
+  --bs-light-rgb: var(--memo-header-text-rgb);
+  --bs-body-bg: var(--memo-bg);
+  --bs-body-bg-rgb: var(--memo-bg-rgb);
+  --bs-body-color: var(--memo-text);
+}
+
+.btn-primary {
+  --bs-btn-color: var(--memo-send-icon);
+  --bs-btn-bg: var(--memo-send);
+  --bs-btn-border-color: var(--memo-send);
+  --bs-btn-hover-color: var(--memo-send-icon);
+  --bs-btn-hover-bg: var(--memo-send);
+  --bs-btn-hover-border-color: var(--memo-send);
+  --bs-btn-active-color: var(--memo-send-icon);
+  --bs-btn-active-bg: var(--memo-send);
+  --bs-btn-active-border-color: var(--memo-send);
+}
+
+.btn-outline-danger {
+  --bs-btn-color: var(--memo-delete);
+  --bs-btn-border-color: var(--memo-delete);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: var(--memo-delete);
+  --bs-btn-hover-border-color: var(--memo-delete);
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: var(--memo-delete);
+  --bs-btn-active-border-color: var(--memo-delete);
+}
+
+body[data-bs-theme] {
+    --bs-body-font-family: "Zen Maru Gothic", sans-serif;
+  }
+
+/* ===== Bootstrap の青が残る場所 ===== */
+
+/* メニューの項目をクリックしたときの色 */
+.dropdown-menu {
+  --bs-dropdown-link-active-bg: var(--memo-main);
+  --bs-dropdown-link-active-color: #ffffff;
+}
+
+/* ボタンをクリックしたときに周りに出る光の色 */
+.btn {
+  --bs-btn-focus-shadow-rgb: var(--memo-main-rgb);
+}
+
+/* 入力欄をクリックしたときの枠と光の色 */
+.form-control:focus {
+  border-color: var(--memo-main);
+  box-shadow: 0 0 0 0.25rem rgba(var(--memo-main-rgb), 0.25);
+}
